@@ -1,11 +1,11 @@
 buildscript {
-    configurations.classpath {
-        resolutionStrategy.force(
-            "com.google.guava:guava:33.8.0-jre",
-            "org.bouncycastle:bcprov-jdk18on:1.87",
-            "org.bouncycastle:bcpkix-jdk18on:1.87",
-            "org.bouncycastle:bcutil-jdk18on:1.87",
-        )
+    dependencies {
+        constraints {
+            classpath("com.google.guava:guava:33.8.0-jre")
+            classpath("org.bouncycastle:bcprov-jdk18on:1.87")
+            classpath("org.bouncycastle:bcpkix-jdk18on:1.87")
+            classpath("org.bouncycastle:bcutil-jdk18on:1.87")
+        }
     }
 }
 
