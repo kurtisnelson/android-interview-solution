@@ -1,10 +1,10 @@
 buildscript {
     dependencies {
         constraints {
-            classpath("com.google.guava:guava:33.8.0-jre")
-            classpath("org.bouncycastle:bcprov-jdk18on:1.87")
-            classpath("org.bouncycastle:bcpkix-jdk18on:1.87")
-            classpath("org.bouncycastle:bcutil-jdk18on:1.87")
+            classpath("com.google.guava:guava:${libs.versions.guava.get()}")
+            classpath("org.bouncycastle:bcprov-jdk18on:${libs.versions.bouncycastle.get()}")
+            classpath("org.bouncycastle:bcpkix-jdk18on:${libs.versions.bouncycastle.get()}")
+            classpath("org.bouncycastle:bcutil-jdk18on:${libs.versions.bouncycastle.get()}")
         }
     }
 }
